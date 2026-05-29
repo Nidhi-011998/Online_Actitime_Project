@@ -1,0 +1,32 @@
+package com.Actitime.testscripts;
+import org.testng.Assert;
+import org.testng.Reporter;
+import org.testng.annotations.Listeners;
+import org.testng.annotations.Test;
+import com.Actitime.generic.BaseClass;
+import com.Actitime.pom.EnterTimeTrack;
+import com.Actitime.pom.TaskList;
+
+@Listeners(com.Actitime.generic.ListnersImplementation.class)
+public class createCustomer extends BaseClass{   
+	@Test
+	public void createCust() {
+		EnterTimeTrack e = new EnterTimeTrack(driver);
+		e.getTaskTab().click();
+		TaskList t = new TaskList(driver);
+		t.getAddnewbtn().click();
+		t.getNewCustomerBtn().click();
+		t.getCustomerNameTbx().sendKeys("HDFC_1");
+		t.getCustomerDescriptionTbx().sendKeys("Banking Project");
+		t.getSelectCustemerDropdown().click();
+		t.getOurComanyDropdown().click();
+		t.getCreateCustomerBtn().click();
+		Reporter.log("Create Customer",true);
+		
+//		EnterTimeTrack e = new EnterTimeTrack(driver);
+//		WebElement logut = e.getLogoutBtn();
+//		WebDriverCommonLib w = new WebDriverCommonLib();
+//		w.mouseHover(driver, logut);
+		Assert.fail();
+	}
+}

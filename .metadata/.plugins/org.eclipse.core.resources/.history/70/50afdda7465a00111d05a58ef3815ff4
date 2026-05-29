@@ -1,0 +1,13 @@
+package com.Actitime.generic;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.Select;
+
+public class WebDriverCommonLib {
+	
+	public void selectOption(WebElement element) {
+	//WebElement mtrListbox=driver.findElement(By.id("mtr"));
+	Select s=new Select(element);
+	s.selectByIndex(0);
+	}
+}

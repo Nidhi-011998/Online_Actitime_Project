@@ -1,0 +1,43 @@
+package com.Actitime.testscripts;
+import java.time.Duration;
+
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.Assert;
+import org.testng.Reporter;
+import org.testng.annotations.Listeners;
+import org.testng.annotations.Test;
+import com.Actitime.generic.BaseClass;
+import com.Actitime.pom.EnterTimeTrack;
+import com.Actitime.pom.TaskList;
+
+@Listeners(com.Actitime.generic.ListnersImplementation.class)
+public class createCustomer extends BaseClass{   
+	@Test
+	public void createCust() throws InterruptedException {
+		EnterTimeTrack e = new EnterTimeTrack(driver);
+		e.getTaskTab().click();
+		TaskList t = new TaskList(driver);
+		t.getAddnewbtn().click();
+		t.getNewCustomerBtn().click();
+		t.getCustomerNameTbx().sendKeys("HDFC_1");
+		t.getCustomerDescriptionTbx().sendKeys("Banking Project");
+		t.getSelectCustemerDropdown().click();	
+		Thread.sleep(3000);
+		//t.getOurComanyDropdown().click();
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+		wait.until(ExpectedConditions.elementToBeClickable(t.getOurComanyDropdown()))
+	    .click();
+		//wait.until(ExpectedConditions.elementToBeClickable();
+		//t.getCreateCustomerBtn().click();
+		Thread.sleep(5000);
+		Reporter.log("Create Customer",true);
+		
+//		EnterTimeTrack e = new EnterTimeTrack(driver);
+//		WebElement logut = e.getLogoutBtn();
+//		WebDriverCommonLib w = new WebDriverCommonLib();
+//		w.mouseHover(driver, logut);
+		Assert.fail();
+	}
+}

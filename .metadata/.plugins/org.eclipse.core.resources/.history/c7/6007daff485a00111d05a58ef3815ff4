@@ -1,0 +1,34 @@
+package com.Actitime.generic;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.Select;
+
+public class WebDriverCommonLib {
+
+	public void selectOption(WebElement element, int option) {
+		Select s=new Select(element);
+		s.selectByIndex(option);
+	}
+
+	public void selectOption(WebElement element,String text) {
+		Select s=new Select(element);
+		s.selectByVisibleText(text);
+	}
+	
+	public void selectOptionByValue(WebElement element,String value) {
+		Select s=new Select(element);
+		s.selectByValue(value);
+	}
+	
+	public void mouseHover(WebDriver driver, WebElement target) {
+		Actions a = new Actions(driver);
+		a.moveToElement(target).perform();
+	}
+	
+	
+	
+	
+
+}

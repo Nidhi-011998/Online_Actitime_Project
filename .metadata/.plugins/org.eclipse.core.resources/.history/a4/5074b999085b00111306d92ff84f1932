@@ -1,0 +1,23 @@
+package com.Actitime.testscripts;
+
+import org.openqa.selenium.WebElement;
+import org.testng.Assert;
+import org.testng.Reporter;
+import org.testng.annotations.Listeners;
+import org.testng.annotations.Test;
+
+import com.Actitime.generic.BaseClass;
+import com.Actitime.generic.WebDriverCommonLib;
+import com.Actitime.pom.EnterTimeTrack;
+@Listeners(com.Actitime.generic.ListnersImplementation.class)
+public class createCustomer extends BaseClass{   
+	@Test
+	public void createCust() {
+		Reporter.log("Create Customer",true);
+//		EnterTimeTrack e = new EnterTimeTrack(driver);
+//		WebElement logut = e.getLogoutBtn();
+//		WebDriverCommonLib w = new WebDriverCommonLib();
+//		w.mouseHover(driver, logut);
+		Assert.fail();
+	}
+}

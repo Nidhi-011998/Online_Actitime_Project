@@ -1,0 +1,14 @@
+package com.Actitime.testscripts;
+
+import org.testng.Assert;
+import org.testng.Reporter;
+import org.testng.annotations.Listeners;
+import org.testng.annotations.Test;
+@Listeners(com.Actitime.generic.ListnersImplementation.class)
+public class createCustomer {   
+	@Test
+	public void createCust() {
+		Reporter.log("Create Customer",true);
+		Assert.fail();
+	}
+}

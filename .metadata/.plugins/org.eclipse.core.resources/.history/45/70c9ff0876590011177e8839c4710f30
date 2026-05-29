@@ -1,0 +1,19 @@
+package com.Actitime.generic;
+
+public class BaseClass {
+   public void OpenBrowser() {
+	   
+   }
+   
+ public void CloseBrowser() {
+	   
+   }
+ 
+ public void Login() {
+	   
+ }
+ 
+ public void Logout() {
+	   
+ }
+}
